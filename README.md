@@ -58,7 +58,7 @@ A small app to fetch boardgame prices on my wishlist!
 ------------
 <p align="center">
 <!-- timestamp starts -->
-This <i>README</i> was last updated Saturday 05 of Dec 2026, at 23:33 EST
+This <i>README</i> was last updated Sunday 06 of Dec 2026, at 23:53 EST
 <!-- timestamp ends -->
 <img alt="Build README" src="https://github.com/Frank-Belanger/Frank-Belanger/actions/workflows/build.yml/badge.svg" align="center" />
 </p>
