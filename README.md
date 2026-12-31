@@ -44,6 +44,7 @@ A small app to fetch boardgame prices on my wishlist!
 | [Deluge-Cleaner](https://github.com/Frank-Belanger/Deluge-Cleaner) | 2025-12-22 | None | 
 | [Frank-Belanger](https://github.com/Frank-Belanger/Frank-Belanger) | 2026-11-08 | This repo is used for the auto generation of a readme that shows latest repos worked on. | 
 | [Frank-Belanger.github.io](https://github.com/Frank-Belanger/Frank-Belanger.github.io) | 2021-10-26 | Github page used as a personal portfolio website | 
+| [MicroTodoClone](https://github.com/Frank-Belanger/MicroTodoClone) | 2026-12-31 | None | 
 | [music-recommender](https://github.com/Frank-Belanger/music-recommender) | 2022-08-08 | Small app making use of spotify's API to browse and play music. | 
 | [Notes](https://github.com/Frank-Belanger/Notes) | 2024-05-07 | None | 
 | [Server](https://github.com/Frank-Belanger/Server) | 2026-04-09 | My own server rack configs | 
@@ -58,7 +59,7 @@ A small app to fetch boardgame prices on my wishlist!
 ------------
 <p align="center">
 <!-- timestamp starts -->
-This <i>README</i> was last updated Tuesday 29 of Dec 2026, at 22:55 EST
+This <i>README</i> was last updated Wednesday 30 of Dec 2026, at 23:01 EST
 <!-- timestamp ends -->
 <img alt="Build README" src="https://github.com/Frank-Belanger/Frank-Belanger/actions/workflows/build.yml/badge.svg" align="center" />
 </p>
